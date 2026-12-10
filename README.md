@@ -14,7 +14,7 @@ Six years in regulated finance operations (controls, data pipelines, vendor onbo
 | Repository | What it does | Link |
 |---|---|---|
 | `assistant-axis-drift` | Public preprint source, Study 2 benchmark transcripts, and detector audit scripts | [repo](https://github.com/notaprompt/assistant-axis-drift) · [DOI](https://doi.org/10.5281/zenodo.25028742) |
-| `forgeframe-mcp` | Local-first SQLite/FTS5 memory, two-stage NREM/REM consolidation, outbound PII proxy, and 11-harness sovereign exporter | [repo](https://github.com/notaprompt/forgeframe-mcp) · [notes](https://campos.works/projects/forgeframe) |
+| `forgeframe-mcp` | Local inference boundary: PII/secret scrubbing proxy, provenance ledger, code-enforced `local-only` rules, NREM/REM memory, and 11-harness exporter | [repo](https://github.com/notaprompt/forgeframe-mcp) · [notes](https://campos.works/projects/forgeframe) |
 | `guardian` | Predecessor Electron control-plane prototype for model inference (`node-pty`, SQLite + FTS5) | [repo](https://github.com/notaprompt/guardian) |
 | `creature-dreams` | Empirical 48-hour memory consolidation replay, offline demo cockpit, and local LoRA experiments | [repo](https://github.com/notaprompt/creature-dreams) |
 | `arena` | Open-source interview reasoning environment and rubric evaluator | [repo](https://github.com/notaprompt/arena) |
