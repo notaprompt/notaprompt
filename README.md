@@ -1,29 +1,27 @@
 ### Alexander Campos
 
-Six years in regulated finance operations (controls, data pipelines, vendor onboarding). I build local-first tools and run empirical evaluations on how persistent memory and long conversations shift language-model behavior.
+I work in regulated finance operations by day and build small checking and local-first tools around language models at night. Most of my repos share one habit: put the check in code, keep private context on your own machine, and leave what broke in the log.
 
 [campos.works](https://campos.works) · [Research](https://campos.works/research) · [alex@campos.works](mailto:alex@campos.works)
 
-#### Research
+#### Small tools you can run on a laptop
 
-- **Decomposing longitudinal persona drift on the Assistant Axis** (December 2026). Pre-registered two-study audit separating user framing from model and cross-chat memory updates across 2,359 scored conversations (2,398 archived), paired with 1,152 public multi-turn benchmark turns across Qwen3 through Qwen3.8. [Zenodo DOI: 10.5281/zenodo.25028742](https://doi.org/10.5281/zenodo.25028742) · [Code & replication](https://github.com/notaprompt/assistant-axis-drift) · [Interactive lab](https://campos.works/research/assistant-axis-drift) · [14-page PDF](https://campos.works/papers/assistant-axis-drift.pdf)
-- **Claims, capacity, and collateral** (October 2026). Working paper on how compute commitments convert into energized capacity and cash, with an [interactive impairment model](https://campos.works/research/claims-capacity-collateral#impairment-scenarios).
+- [`slop-cop`](https://github.com/notaprompt/slop-cop): Checks drafts before publishing. Catches lazy phrasing first, then runs stripped text sequentially past 4-bit Qwen3.5-9B and Gemma 4 E4B on Apple Silicon inside a ~6 GB RAM budget.
+- [`learn-loop`](https://github.com/notaprompt/learn-loop): Point your coding agent at your own notes, play an adaptive quiz in one HTML file, and let it write the next round from the questions you were sure about and missed.
+- [`assay`](https://github.com/notaprompt/assay): Local TypeScript workbench for writing adversarial finance evaluations. Keeps reference foils separate from shipped rubric fields at compile time and checks weighted pass-rate math on export.
+- [`voice-widget`](https://github.com/notaprompt/voice-widget): Local macOS transcription widget in Swift over `whisper.cpp`. Click to record, click to stop, text on clipboard. Audio never leaves the machine.
+- [`agent-seo`](https://github.com/notaprompt/agent-seo): Drop-in templates and validation checklist for making a website readable to agents (`agent.json`, `llms.txt`, JSON-LD).
 
-#### Pinned repositories
+#### Systems and memory experiments
 
-| Repository | What it does | Link |
-|---|---|---|
-| `assistant-axis-drift` | Public preprint source, Study 2 benchmark transcripts, and detector audit scripts | [repo](https://github.com/notaprompt/assistant-axis-drift) · [DOI](https://doi.org/10.5281/zenodo.25028742) |
-| `forgeframe-mcp` | Local inference boundary: PII/secret scrubbing proxy, provenance ledger, code-enforced `local-only` rules, NREM/REM memory, and 11-harness exporter | [repo](https://github.com/notaprompt/forgeframe-mcp) · [notes](https://campos.works/projects/forgeframe) |
-| `guardian` | Predecessor Electron control-plane prototype for model inference (`node-pty`, SQLite + FTS5) | [repo](https://github.com/notaprompt/guardian) |
-| `creature-dreams` | Empirical 48-hour memory consolidation replay, offline demo cockpit, and local LoRA experiments | [repo](https://github.com/notaprompt/creature-dreams) |
-| `arena` | Open-source interview reasoning environment and rubric evaluator | [repo](https://github.com/notaprompt/arena) |
-| `acampos.dev` | Source for `campos.works`: essays, project logs, and interactive research tools | [repo](https://github.com/notaprompt/acampos.dev) |
+- [`forgeframe-mcp`](https://github.com/notaprompt/forgeframe-mcp): Local boundary proxy and SQLite memory graph over MCP. Scrubs personal data on localhost before cloud calls and exports filtered configs across 11 coding harnesses. ([project notes](https://campos.works/projects/forgeframe))
+- [`creature-dreams`](https://github.com/notaprompt/creature-dreams): Personal memory, offline sleep consolidation, and local fine-tuning experiments on a Mac, including a 48-hour correction replay and an offline HTML demo.
+- [`guardian`](https://github.com/notaprompt/guardian): Earlier Electron prototype that proved the local workspace and reframing-detection loop before ForgeFrame.
+- [`distillery-intake`](https://github.com/notaprompt/distillery-intake): Phone-to-laptop reading queue using local Whisper and Ollama to filter links before anything enters memory.
+- [`acampos.dev`](https://github.com/notaprompt/acampos.dev): Source for [campos.works](https://campos.works) (Astro, vanilla JS, WebGL2, 1-bit Bayer dither marks).
 
-#### Additional open-source tools
+#### Research and empirical audits
 
-- [`assay`](https://github.com/notaprompt/assay): Adversarial benchmark authoring workbench with compiler-enforced `Foil` human-authorship isolation and `.xlsx` export.
-- [`golem`](https://github.com/notaprompt/golem): Sealed local `Pythia-160M` cockpit streaming residual-stream PCA trajectories and emotion probe scores.
-- [`vaultql`](https://github.com/notaprompt/vaultql): RBAC-scoped NLP-to-SQL interface and AST query validator built around synthetic credit union schemas.
-- [`judgment-kernel`](https://github.com/notaprompt/judgment-kernel): Pure-core inspectable judgment matrix (`kernel.py`) and rule-existence validation for agent routing.
-- [`distillery-intake`](https://github.com/notaprompt/distillery-intake): Local Flask intake server, Whisper transcriber, Ollama lens worker, and archive distiller for `@forgeframe/server`.
+- [`assistant-axis-drift`](https://github.com/notaprompt/assistant-axis-drift): Pre-registered audit measuring how persistent memory and model updates shift assistant behavior across 21 months of chats and 1,152 public model turns. [Interactive lab](https://campos.works/research/assistant-axis-drift) · [14-page PDF](https://campos.works/papers/assistant-axis-drift.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25028742)
+- [Claims, capacity, and collateral](https://campos.works/research/claims-capacity-collateral): Working note and 36-month cash impairment model tracing compute commitments to working power and cash.
+- [`golem`](https://github.com/notaprompt/golem), [`vaultql`](https://github.com/notaprompt/vaultql), [`judgment-kernel`](https://github.com/notaprompt/judgment-kernel), [`arena`](https://github.com/notaprompt/arena): Smaller experiments in local interpretability, credit-union SQL checks, routing rules, and interview evaluation.
