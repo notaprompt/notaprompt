@@ -23,6 +23,6 @@ I work in regulated finance operations by day and build small checking and local
 
 #### Research and empirical audits
 
-- [`assistant-axis-drift`](https://github.com/notaprompt/assistant-axis-drift): Pre-registered audit measuring how persistent memory and model updates shift assistant behavior across 21 months of chats and 1,152 public model turns. [Interactive lab](https://campos.works/research/assistant-axis-drift) · [14-page PDF](https://campos.works/papers/assistant-axis-drift.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25028742)
+- [`assistant-axis-drift`](https://github.com/notaprompt/assistant-axis-drift): Pre-registered audit measuring how persistent memory and model updates shift assistant behavior across 21 months of chats and 1,152 public model turns. [Interactive lab](https://campos.works/research/assistant-axis-drift) · [14-page PDF](https://campos.works/papers/assistant-axis-drift.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25067068)
 - [Claims, capacity, and collateral](https://campos.works/research/claims-capacity-collateral): Working note and 36-month cash impairment model tracing compute commitments to working power and cash.
 - [`golem`](https://github.com/notaprompt/golem), [`vaultql`](https://github.com/notaprompt/vaultql), [`judgment-kernel`](https://github.com/notaprompt/judgment-kernel), [`arena`](https://github.com/notaprompt/arena): Smaller experiments in local interpretability, credit-union SQL checks, routing rules, and interview evaluation.
