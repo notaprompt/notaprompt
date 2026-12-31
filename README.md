@@ -14,6 +14,7 @@ I work in regulated finance operations by day and build small checking and local
 
 #### Systems and memory experiments
 
+- [Cloud Backoffice](https://campos.works/projects/cloud-backoffice): Reference architecture for a $0/mo Cloudflare Workers, D1, and Workers AI operating loop with atomic SQLite deduping, a 4-second bounded edge classifier behind deterministic circuit breakers, and voice/alert failover (write-up and architecture diagram on site).
 - [`forgeframe-mcp`](https://github.com/notaprompt/forgeframe-mcp): Local boundary proxy and SQLite memory graph over MCP. Scrubs personal data on localhost before cloud calls and exports filtered configs across 11 coding harnesses. ([project notes](https://campos.works/projects/forgeframe))
 - [`creature-dreams`](https://github.com/notaprompt/creature-dreams): Personal memory, offline sleep consolidation, and local fine-tuning experiments on a Mac, including a 48-hour correction replay and an offline HTML demo.
 - [`guardian`](https://github.com/notaprompt/guardian): Earlier Electron prototype that proved the local workspace and reframing-detection loop before ForgeFrame.
